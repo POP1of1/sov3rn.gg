@@ -4,13 +4,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SOV3RN — Skill. Discipline. SOV3RN(ty).</title>
-<meta name="description" content="SOV3RN treats wagering as a discipline, not a gamble. Cross-book strategy, a free curriculum, and a mentor that walks with you. Educational only. Never a pick service.">
+<meta name="description" content="Learn the math of sports wagering: hedging, bonuses, bankroll. Free to start. No picks. 21+.">
+<meta name="theme-color" content="#0A0510">
 <link rel="canonical" href="https://sov3rn.gg/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="SOV3RN — Skill. Discipline. SOV3RN(ty).">
-<meta property="og:description" content="A community and a system for treating wagering as a discipline, not a gamble. Learning is free, forever.">
+<meta property="og:description" content="Learn the math of sports wagering: hedging, bonuses, bankroll. Free to start. No picks. 21+.">
 <meta property="og:url" content="https://sov3rn.gg/">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://sov3rn.gg/og-sov3rn.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The SOV3RN emblem">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Sov3rngg">
+<meta name="twitter:title" content="SOV3RN — Skill. Discipline. SOV3RN(ty).">
+<meta name="twitter:description" content="Learn the math of sports wagering: hedging, bonuses, bankroll. Free to start. No picks. 21+.">
+<meta name="twitter:image" content="https://sov3rn.gg/og-sov3rn.png">
 <link rel="icon" type="image/svg+xml" href="/sovrn-emblem.svg">
 <style>
   :root{
@@ -116,6 +125,7 @@
   .trust p{font-size:13.5px;color:var(--ink-soft)}
   .form-submit{width:100%;text-align:center;font-size:16px;padding:16px}
   .form-msg{text-align:center;margin-top:14px;font-size:14px;color:var(--gold-bright);min-height:20px}
+  .form-note{max-width:600px;margin:14px auto 0;text-align:center;font-size:13.5px;color:var(--ink-faint)}
 
   .honest{padding:48px 0 0}
   .honest .strip{max-width:760px;margin:0 auto;font-size:13.5px;color:var(--ink-faint);text-align:center;line-height:1.7}
@@ -141,6 +151,7 @@
     .walk .arrow{display:none}
   }
 </style>
+<noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 </head>
 <body>
 <nav>
@@ -160,7 +171,7 @@
   </div>
   <div class="eyebrow">Skill · Discipline · SOV3RN(ty)</div>
   <h1>SOV<span class="three">3</span>RN</h1>
-  <p class="sub">A community and a system for treating wagering as a discipline — not a gamble. Cross-book strategy, guided learning, and a mentor that walks with you.</p>
+  <p class="sub">Learn the math of sports wagering: hedging, bonuses, bankroll. Free to start. No picks. 21+.</p>
   <div class="row">
     <a href="#enter" class="btn btn-gold">Request Entry</a>
     <a href="#philosophy" class="btn btn-ghost">How it works</a>
@@ -173,7 +184,7 @@
 <section id="philosophy" class="philo">
   <div class="wrap">
     <div class="sec-eyebrow reveal">The Philosophy</div>
-    <h2 class="sec-title reveal">This is not gambling.<br>It's a discipline.</h2>
+    <h2 class="sec-title reveal">It's still wagering.<br>The difference is the method.</h2>
     <p class="sec-lead reveal">SOV3RN treats the books as a market to be worked with skill — hedging across them, converting bonuses, and compounding patiently. The edge isn't luck. It's process, repeated.</p>
     <div class="pillars">
       <div class="pillar reveal">
@@ -189,7 +200,7 @@
       <div class="pillar reveal">
         <div class="n">03</div>
         <h3>Compound, don't chase</h3>
-        <p>Small, repeatable gains stacked over time. Variance respects nothing, so the plan is patience — the engine is built to grow, not to gamble.</p>
+        <p>Steady, measured steps over time. Variance respects nothing, so the plan is patience: some weeks are down, and the method plans for that.</p>
       </div>
     </div>
     <div class="plain reveal">
@@ -211,17 +222,17 @@
       <div class="tool reveal">
         <div class="tag">The Mentor · <span class="cmd">/ask</span></div>
         <h3>A teacher, on call</h3>
-        <p>Ask anything — from "what is a middle?" to "how do I think about bankroll?" The mentor answers in SOV3RN's voice, grounded in the framework, built to teach rather than to tell.</p>
+        <p>Ask anything — from "what is a middle?" to "how do I think about bankroll?" The mentor is an AI that answers in SOV3RN's voice, grounded in the framework, built to teach rather than to tell.</p>
       </div>
       <div class="tool reveal">
         <div class="tag">The Scanner · <span class="cmd">/scan</span></div>
         <h3>The market, read for you</h3>
-        <p>Lines across your registered books, surfaced where a hedge is possible. You pull it when you want to operate. It never pushes.</p>
+        <p>Lines across your registered books, surfaced where a hedge is possible. You pull it when you want to operate. Alerts are opt-in: turn them on with <span class="cmd">/alert_on</span> and matches reach you for a few hours after each scan.</p>
       </div>
       <div class="tool reveal">
         <div class="tag">The Calculators</div>
         <h3>Exact stakes, every time</h3>
-        <p><span class="cmd">/lowhold</span> sizes both sides of a hedge. <span class="cmd">/promo_converter</span> turns a bonus into withdrawable cash, with the rollover shown plainly. The arithmetic is exact or it doesn't ship.</p>
+        <p><span class="cmd">/lowhold</span> sizes both sides of a hedge. <span class="cmd">/promo_converter</span> shows what a free bet is likely worth in cash, and <span class="cmd">/rollover</span> shows what a bonus nets after its playthrough. The arithmetic is exact or it doesn't ship.</p>
       </div>
       <div class="tool reveal">
         <div class="tag">The Paper Track</div>
@@ -230,7 +241,7 @@
       </div>
     </div>
     <div class="walk reveal">
-      <span class="step">Six lessons</span><span class="arrow">→</span>
+      <span class="step">Six modules</span><span class="arrow">→</span>
       <span class="step">A paper bet</span><span class="arrow">→</span>
       <span class="step">A bonus plan</span><span class="arrow">→</span>
       <span class="step">A bank book</span><span class="arrow">→</span>
@@ -257,13 +268,13 @@
       <div class="door reveal">
         <div class="k">02 · Play first</div>
         <h3>Primates Arena</h3>
-        <p>A free skill game: pick winners, build streaks, earn honors. Zero stakes, and rewards that are never money. It teaches the reads in play.</p>
+        <p>A free pick'em for everyone. Pick winners, build streaks, earn badges that never come off. Zero stakes, and rewards are never money.</p>
         <a class="more" href="/arena/">Start Here →</a>
       </div>
       <div class="door reveal">
-        <div class="k">03 · Three minutes</div>
+        <div class="k">03 · Two minutes</div>
         <h3>Then <span class="cmd">/start</span></h3>
-        <p>Once inside, one command picks the right path: new to all of this, holding books already, or just here for the tour. Three paths, none wrong.</p>
+        <p>One command walks you through setup, whether you're new or already holding books. Then three short lessons, at your pace.</p>
         <a class="more" href="#inside">What's inside →</a>
       </div>
     </div>
@@ -280,15 +291,15 @@
     <form class="form-shell reveal" id="entryForm" action="mailto:Sov3rn.gg@gmail.com?subject=Request%20Entry" method="post" enctype="text/plain">
       <div class="field">
         <label for="f-name">Your name <small>(or how you'd like to be known)</small></label>
-        <input id="f-name" name="name" type="text" autocomplete="name" maxlength="80">
+        <input id="f-name" name="name" type="text" autocomplete="name" maxlength="80" required>
       </div>
       <div class="field">
         <label for="f-reach">Best way to reach you <small>(email or Discord handle)</small></label>
-        <input id="f-reach" name="reach" type="text" autocomplete="email" maxlength="120">
+        <input id="f-reach" name="reach" type="text" autocomplete="off" maxlength="120" required>
       </div>
       <div class="field">
         <label for="f-why">What draws you to SOV3RN?</label>
-        <textarea id="f-why" name="why" maxlength="1200"></textarea>
+        <textarea id="f-why" name="why" autocomplete="off" maxlength="1200" required></textarea>
       </div>
       <div class="trust">
         <div class="lock">🔒</div>
@@ -297,12 +308,13 @@
       <button type="submit" class="btn btn-gold form-submit">Request Entry</button>
       <div class="form-msg" id="formMsg"></div>
     </form>
+    <p class="form-note reveal">We reply within 48 hours.<br>Your note goes only to the operator, and is used only to reply.</p>
   </div>
 </section>
 
 <div class="honest">
   <div class="wrap">
-    <p class="strip"><b>Educational only.</b> SOV3RN teaches a method; you decide and you place every position yourself. Nothing here is a prediction, a pick or a promise of income. Results vary, and variance is normal. <b>What costs what:</b> the education and the community are free; the toolkit and live coaching will be paid at some point, and never a pick service or a book’s kickback. <b>Legal age where you live, and your local laws apply.</b> If wagering has ever caused you harm, this is not the right tool right now — the National Council on Problem Gambling is at 1-800-522-4700.</p>
+    <p class="strip"><b>Educational only.</b> SOV3RN teaches a method; you decide and you place every position yourself. Nothing here is a prediction, a pick or a promise of income. Results vary, and variance is normal. <b>What costs what:</b> the education and the community are free; the toolkit and live coaching will be paid at some point, and never a pick service or a book’s kickback. <b>21+ where applicable · know your local wagering laws.</b> If wagering has ever caused you harm, this is not the right tool right now — the National Council on Problem Gambling is at <a href="tel:+18006973738" style="color:var(--gold)">1-800-MY-RESET</a>.</p>
   </div>
 </div>
 
@@ -313,7 +325,7 @@
   <div class="gg">GG</div>
   <div class="by">SOV<span class="three">3</span>RN · built by 1of1</div>
   <div class="inf">The moments we share become timeless through infinity</div>
-  <div class="copy">© 2026 SOV3RN · Built with discipline. · <a href="/arena/" style="color:var(--gold)">Primates Arena</a></div>
+  <div class="copy">© 2026 SOV3RN · Built with discipline. · <a href="/arena/" style="color:var(--gold)">Primates Arena</a> · <a href="https://x.com/Sov3rngg" target="_blank" rel="noopener" style="color:var(--gold)">@Sov3rngg on X</a></div>
 </footer>
 
 <script>
@@ -331,7 +343,7 @@
       e.preventDefault();
       var v=function(id){ return (document.getElementById(id).value||'').trim(); };
       var body='Name: '+v('f-name')+'\nReach me: '+v('f-reach')+'\n\nWhat draws me to SOV3RN:\n'+v('f-why')+'\n\n— sent from sov3rn.gg';
-      window.location.href='mailto:Sov3rn.gg@gmail.com?subject='+encodeURIComponent('Request Entry — SOV3RN')+'&body='+encodeURIComponent(body);
+      window.location.href='mailto:Sov3rn.gg@gmail.com?subject='+encodeURIComponent('Request Entry')+'&body='+encodeURIComponent(body);
       document.getElementById('formMsg').textContent='Your mail app should open with the request. If it didn’t, email Sov3rn.gg@gmail.com with the same three lines.';
     });
   })();

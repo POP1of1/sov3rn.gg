@@ -4,6 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Primates Arena — Rulebook</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@500;700&display=swap">
 <meta name="description" content="The full written rules of the Primates Arena: scoring, honors, the Eliminator, the season, the house rules, and the receipts.">
 <meta name="theme-color" content="#0A0510">
 <link rel="icon" href="favicon.png" type="image/png">
@@ -19,7 +22,6 @@
 <meta name="twitter:image" content="https://sov3rn.gg/arena/og-arena.png">
 </head>
 <body>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Barlow:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@500;700&display=swap">
 <style>
   :root{
     --night:#0A0510; --panel:#130A1B; --panel2:#1A0F24; --line:#2B1C36; --line2:#3A2848;
@@ -174,6 +176,7 @@
 
 <section class="hero">
   <div class="in">
+    <p><a href="/arena/">← Start here</a></p>
     <div class="eyebrow">Skill pick’em · Discord · open to everyone</div>
     <h1>Free.<br>Zero stakes.<br><span class="r">Same seat</span> for everybody.</h1>
     <p class="lede">Pick winners. Build streaks. Earn honors that never come off your card — and a shot at Primates that leave the operator’s wallet, never money. No purchase. No holding requirement. Ever.</p>
@@ -208,7 +211,6 @@
   <h2>A pick’em for the jungle, run in the open</h2>
   <p class="big">The Arena is a free skill game inside the Primates Discord. Every day a board of real games goes up — NFL, college football, MMA, whatever’s in season. You pick winners. Right picks pay, wrong picks cost, streaks multiply. That’s the whole game.</p>
   <p>Nothing here costs anything and nothing here pays out in money. What you can win is permanent honors on your card, and — through the season’s draws — Primates the operator has already set aside. Every seat is the same seat: a holder and a first-day visitor play the exact same board on the exact same terms.</p>
-  <p>It’s also the front door to SOV3RN. If you’re new to all of this, the Arena is where you start.</p>
 </section>
 
 <section id="play">
@@ -217,12 +219,12 @@
   <p>Run <span class="cmd">/arena</span> in the Arena channel. Today’s board comes up with a price next to every side. Tap the side you like. That’s a pick. It locks at that game’s kickoff (MMA picks close 3 hours before each fight’s listed time), and you can change your mind any time before then.</p>
 
   <div class="slate" aria-label="Example board">
-    <div class="hd"><span>SUNDAY · NFL · 14 GAMES</span><span>picks 3 / 8</span></div>
+    <div class="hd"><span>SUNDAY · NFL · 14 GAMES</span><span>picks 3 / 12</span></div>
     <div class="row picked"><div class="teams"><strong>Jets</strong><em>at Bills · 1:00 PM ET</em></div><div class="px dog">+20<small>underdog</small></div></div>
     <div class="row"><div class="teams"><strong>Bills</strong><em>vs Jets · 1:00 PM ET</em></div><div class="px">+6<small>favorite</small></div></div>
     <div class="row picked"><div class="teams"><strong>Cowboys</strong><em>at Eagles · 4:25 PM ET</em></div><div class="px">+10<small>pick’em</small></div></div>
   </div>
-  <p><em style="color:var(--dim);font-size:14px">Example board. Prices are illustrative; real ones come from the day’s odds.</em></p>
+  <p><em style="color:var(--dim);font-size:14px">Example board. Prices are illustrative; real ones are set from each game’s line.</em></p>
 
   <h3>The math</h3>
   <div class="math">
@@ -230,10 +232,10 @@
     <div class="neg"><b>−4</b><span>wrong pick, favorite or dog</span></div>
     <div><b>×</b><span>streaks multiply your score</span></div>
   </div>
-  <p>The price is set the moment you pick, not when the game ends. Underdogs pay the most because they lose the most. Soccer is graded on the 90-minute result, and a draw is its own result. A cancelled game, or a tie in any other sport, is a <b>void</b>: no points, no penalty, your streak untouched. The pick still counts toward the day’s limit. If a fight is pulled from its card before it locks, your pick on it is void, and if it’s still the same ET day, you get that pick back.</p>
+  <p>The price you see when you pick is the price you get. Underdogs pay the most because they lose the most. Soccer is graded on the 90-minute result, and a draw is its own result. A cancelled game, or a tie in any other sport, is a <b>void</b>: no points, no penalty, your streak untouched. The pick still counts toward the day’s limit. If a fight is pulled from its card before it locks, your pick on it is void, and if it’s still the same ET day, you get that pick back.</p>
   <p>Eight picks a day, twelve on weekends. Saturday and Sunday each get their own twelve. Use them on the games you actually have a read on; a wrong pick costs the same whether you took a lock or a longshot.</p>
   <p><b>The board runs in sprints.</b> Four this season, about four weeks each, every sport on every board. Each sprint ends with a podium, permanent badges, and a prize to the champion — a different one every sprint. Then the board resets to zero and everyone is back in it. The sprint running now is <b>OVERTIME</b>, Dec 8 → Jan 10, the last of the season.</p>
-  <div class="callout"><b>Your card is public.</b> <span class="cmd">/arena_dashboard</span> shows your score, streak, badges and rank. Tap <b>Share to channel</b> and it drops in the room. Half of what makes this fun is everyone seeing the board.</div>
+  <div class="callout"><span class="cmd">/arena_dashboard</span> shows your card: score, streak, badges and rank. Tap <b>📣 Share my card</b> and it drops in the room. Half of what makes this fun is everyone seeing the board.</div>
 </section>
 
 <section id="earn">
@@ -264,8 +266,8 @@
 <section id="elim">
   <div class="eyebrow">The Eliminator</div>
   <h2>One team a week. Lose, and the Boneyard has you.</h2>
-  <p>Survivor, Primates-style. Every NFL week you pick <b>one team</b> to win straight-up. Win, you live. Can’t reuse a team all season. Miss it entirely and the bot picks your biggest unused favorite for you — forgetting is not how you go out here.</p>
-  <p><b>There is no weekly deadline — only your team’s kickoff.</b> Pick a team in the week’s first game and you’re locked that night; pick a Sunday team and you have all weekend; take the Monday-nighter and you can watch the whole slate first, then decide. Change your pick as often as you like until that game starts.</p>
+  <p>Survivor, Primates-style. Every NFL week you pick <b>one team</b> to win straight-up. Win, you live. Can’t reuse a team all season.</p>
+  <p><b>Your pick locks at your team’s kickoff.</b> There’s no weekly deadline. Take a Thursday team and you’re locked that night; take a Sunday or Monday team and you have longer. One catch: if you haven’t picked by the week’s first kickoff, the bot gives you your biggest unused favorite. You can swap it for any team that hasn’t kicked off yet.</p>
   <div class="states">
     <div class="st"><b>The Living</b><span>Alive. One pick a week. Win and stay.</span></div>
     <div class="arr">first loss →</div>
@@ -281,7 +283,7 @@
   <div class="eyebrow">The season</div>
   <h2>The Jungle Season</h2>
   <div class="cal">
-    <div><time>Sept 9</time><p>The Jungle Season opens. Sprint 1 — <em>Opening Drive</em> — begins; Road to Kickoff champion crowned and paid.</p></div>
+    <div><time>Sept 9</time><p>The Jungle Season opens. Sprint 1 — <em>Opening Drive</em> — begins; Road to Kickoff champion crowned.</p></div>
     <div><time>Oct 7</time><p>Opening Drive closes. Shivam uchiha takes the Misfit; PRIMETIME opens the same morning.</p></div>
     <div class="live"><time>Every week</time><p>Eliminator picks lock <em>per team, at that team’s kickoff</em> — the week’s first game for an opener team, Monday night for a Monday one. There is no shared deadline.</p></div>
     <div><time>Saturdays</time><p>College football through bowl season, up to 20 games a board.</p></div>
@@ -323,21 +325,22 @@
     <div><div><b>1K Club</b><em>Career 1,000 points · in order of crossing</em></div><div class="pts">Shivam uchiha · FlannelMerc · Lord Skywanker · pArtySHIP · UltraAlpha7 · 1of1 · Heretik23 | Primate_Punk · Lady Warrior · bob_carsyn.</div></div>
     <div><div><b>5K Club</b><em>Career 5,000 points · minted Dec 9, 2026</em></div><div class="pts">Shivam uchiha · FlannelMerc · Heretik23 | Primate_Punk · UltraAlpha7</div></div>
   </div>
-  <p>Contest archives are kept in full. Podium badges, participation badges and milestones from every sprint are on the winners’ cards today — run their <span class="cmd">/arena_dashboard</span> and look.</p>
+  <p>Contest archives are kept in full. Podium badges, participation badges and milestones from every sprint are on the winners’ cards today. Ask them to share theirs.</p>
 </section>
 
 <section id="cmds">
   <div class="eyebrow">Commands</div>
   <h2>Six commands. That’s all of it.</h2>
   <div class="cmds">
-    <span class="cmd">/arena</span><p>Today’s board. Pick, change picks, see the sprint standings.</p>
-    <span class="cmd">/arena_dashboard</span><p>Your card — score, streak, badges, rank. <b>Share to channel</b> posts it.</p>
+    <span class="cmd">/arena</span><p>Today’s board. Pick, change picks, then tap Done for your card and the standings.</p>
+    <span class="cmd">/arena_dashboard</span><p>Your card — score, streak, badges, rank. <b>📣 Share my card</b> posts it.</p>
     <span class="cmd">/arena_help</span><p>How to play and how to win, in short lessons.</p>
     <span class="cmd">/arena_grudge</span><p>Challenge another player to a 1v1. Accept, decline, or check your rivalry record.</p>
     <span class="cmd">/eliminator</span><p>Make this week’s pick, if you’re in this season’s run. Re-pick until your team kicks off.</p>
     <span class="cmd">/eliminator_board</span><p>The Living, the Boneyard, the Fallen. Who’s left.</p>
   </div>
   <p>The Arena is where you earn. See you on the board. 🦍</p>
+  <p><a href="https://discord.gg/KrYHgHyFxs" target="_blank" rel="noopener">Open the Discord</a></p>
 </section>
 </main>
 </div>
